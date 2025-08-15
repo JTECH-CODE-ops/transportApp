@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Confirmation</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="container" style="background-image: url(./bgimg/eef30fbbaacf92c17f2cb7d9c124ef38.jpg);">
+        <div id="ticketWrapper">
+            <h2>Ticket Summary</h2>
+            <div id="ticketDetails"></div>
+        </div>
+
+        <button onclick="window.print()">Print Ticket</button>
+        <button id="downloadPdf">Donwload Ticket as PDF</button>
+    </div>
+
+
+
+    <!-- add the html2pdf library before your script tag -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    
+    <script src="./js/ticket.js"></script>
+</body>
+
+</html>

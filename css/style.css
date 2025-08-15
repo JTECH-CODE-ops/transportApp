@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #021425;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    background-image: url(../bgimg/842b05095e8e166a2ce80f044bb39a00.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 3px solid gold;
+    padding: 30px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: orange;
+}
+
+#Himg {
+    border-radius: 13px;
+    width: 30px;
+    position: relative;
+    top: 57px;
+    left: 90px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border-radius: 1px solid #ccc;
+}
+
+input:hover {
+    border: 2px solid blue;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #008cff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #006ecc;
+}
+
+.bus-card {
+    background: #f8f9fb;
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 4px solid #008cff;
+    border-radius: 8px;
+}
+
+.bus-card h3 {
+    margin: 0 0 10px;
+}
+
+/* seat styling */
+.seat {
+    display: inline-block;
+    margin: 10px;
+}
+
+.seat button {
+    padding: 10px 20px;
+    background-color: #f1f1f1;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.seat button.selected {
+    background-color: brown;
+    color: white;
+    border-color: brown;
+}
+
+.seatimg{
+    margin-left: -20px;
+}
+
+button:hover {
+    background-color: chocolate;
+}
+
+/* passenger seat styling */
+.passenger-block {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid blueviolet;
+    border-radius: 8px;
+}
+.passenger-block input {
+    width: 95%;
+}
+
+@media screen and (max-width: 600px) {
+    #Himg {
+        left: 1px;
+    }
+
+    h1 {
+        color: blue;
+    }
+}
+
+
